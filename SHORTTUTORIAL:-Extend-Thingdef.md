@@ -1,5 +1,5 @@
 
-# So you want to be able to... add new tags to <ThingDef> when you're defining a new Thing?
+# So you want to be able to... add new tags to a &gt;Def&lt; when you're defining a new Thing?
 
 
 # Steps
