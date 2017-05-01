@@ -1,6 +1,9 @@
-So you want to be able to add new tags to <ThingDef> when you're defining a new Thing?
+
+# So you want to be able to
+...add new tags to <ThingDef> when you're defining a new Thing?
 
 
+# Steps
 1. In code, create a new class (ex. "AThingDef") in your namespace (ex. "A") that inherits from ThingDef.
 2. In code, add an attribute to this class (ex. "public int A = 1;").
 3. In XML, create a new Thing (ex. "AThing") using the above ThingDef (ex. "AThingDef").
@@ -20,10 +23,12 @@ So you want to be able to add new tags to <ThingDef> when you're defining a new 
     </ThingDef>
 
 
+## Additional Comments
 
-
-
-Properties
+* Why or WTF? Since Things are generated from a ThingDef, and a ThingDef is pointed back to by each Thing (via 'this.def'), then by creating a new ThingDef, the Thing is created with these additional attributes.
+* Why not `<AThingDef>...</AThingDef>` in the XML file directly? Well sure, go for it. But, if you intend to reference a your new object as a ThingDef or any other specific type, it won't work because it isn't aware of inheritance and you will get unable to resolve errors. That's the magic of `Class='...'`.
+* Properties are nice to have since you can store multiple values (think Comps). To add something link Comps, to your newly defined Def (ex. "AThingDef") use:
+    public List<AProperties> aprops = new List<AProperties>();
 
 
 
