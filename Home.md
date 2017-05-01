@@ -34,4 +34,31 @@ Seriously, there are so many mods, there is generally one, probably of high qual
 
 * [Directory Information]()
 * [Mac Modding HowTo]()
-* 
+
+
+# Listed Notes of Interest
+
+* "Verse.Thing" (**Thing** hereafter) is the base of every class. So, "RimWorld.Plant" inherits from it.
+* **Thing** is instantiated in RimWorld to create an object.
+* **Thing** contains a "def" of "Verse.ThingDef".
+* "Verse.ThingDef" (**ThingDef** hereafter) is populated by the XML files and used to create a Thing.
+* **Thing** is created by `ThingMaker.MakeThing(ThingDef def, ThingDef Stuff = null)`. Generally, it creates a new Thing from the `ThingDef def`, sets newly created `Thing`'s def to `ThingDef`, and sets the stuff the new Thing is made of to Stuff. Some items need stuff (ex. steel weapons, granite walls, etc.).
+
+ThingMaker
+
+# Defined
+
+* ThingComp
+* Comp
+* Property
+* Facilities
+* ex. Plant, Building
+* Thing
+ThingDef -> BuildableDef
+ThingClass
+Utility
+
+
+## Short Tutorials
+* [Extend ThingDef]() - When you want to add new tags/attributes to an XML description.
+  
