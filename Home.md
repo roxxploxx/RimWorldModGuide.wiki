@@ -60,5 +60,5 @@ Utility
 
 
 ## Short Tutorials
-* [Extend ThingDef](SHORTTUTORIAL Extend Thingdef) - When you want to add new tags/attributes to an XML description.
+* [[Extend ThingDef|SHORTTUTORIAL Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
   
