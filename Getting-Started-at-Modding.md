@@ -1,4 +1,4 @@
-Dont. Not before you do the following.
+Don't. Not before you do the following.
 
 ## Step 1: Search for a Mod Already Doing What You Want
 
