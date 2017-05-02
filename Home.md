@@ -1,4 +1,4 @@
-# Roxxploxx RimWorldModGuide - Welcome
+# Roxxploxx RimWorld Mod Guide - Welcome!
 This guide will assist people trying to mod RimWorld, especially those doing more advanced modding. There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and approaches of deep topics, over step-by-step instruction. 
 
 Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
