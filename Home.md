@@ -7,6 +7,10 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 * [[Development Gotchas]]
 
 
+### Basics of Modding Approaches
+* (so easy) Create XML to apply existing functionality in new ways to make new things
+* (easy if can code) Create a C# class to make new functionality, which can be applied in XML to ThingDefs.
+* (harder) Use Code Injection to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
 
 ## So you want to...
 * **Add a new Thing to RimWorld** - Add a new ThingDef in XML
