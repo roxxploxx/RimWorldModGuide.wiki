@@ -1,1 +1,30 @@
-Welcome to the RimWorldModGuide wiki!
+# Roxxploxx RimWorldModGuide - Welcome
+
+This guide will assist people trying to mod RimWorld, especially those doing more advanced modding. There are many guides out there but with spotting coverage of topics (from thin to outstanding) or at different technical levels. Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
+
+* [[Getting Started at Modding]]
+* [[Key Points of Understanding]]
+* [[Development Gotchas]]
+
+
+## Basics of Modding
+### Approaches
+* **Easy:** Create XML to apply existing functionality in new ways to make new things
+* **Easy if can code:** Create a C# class to make new functionality, which can be applied in XML to ThingDefs.
+* **Harder:** Use Code Injection to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
+
+### So you want to...
+* **Add a new Thing to RimWorld** - Add a new ThingDef in XML
+* **Add a new Thing to RimWorld, like an existing one** - Read the Core XML and use an abstract XML def as a Parent
+* **Add a new building or plant** - As above, but make sure the category tag is set so your building tag gets used.
+* **Create new functionality of a Thing in RimWorld** - Create c# object and a ThingDef that uses it with &lt;thingClass&gt; pointing to MyNamespace.MyNewClass.
+* **Add new data to a Thing in RimWorld** - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
+* **Change the Core code** - Code injection. See HugsLib.
+* **Change the value of a Core static class** - Code injection, but easier. See HugsLib.
+
+
+### Short Tutorials
+* [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
+* [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
+* [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
+* [[Make a Component | SHORTTUTORIAL: Make a Component]] - Make a useful, reusable, nugget of functionality.
