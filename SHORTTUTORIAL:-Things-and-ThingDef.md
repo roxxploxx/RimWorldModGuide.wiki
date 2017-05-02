@@ -11,3 +11,4 @@ If you are not confused about how Thing and ThingDef and CompProperties and Thin
 * The ExposeData method is used to copy data from a ThingDef to a Thing from XML or from a save file.
 * The PostExposeData method is used to copy data from CompProperties to ThingComp.
 * For your classes, create methods and local data on the Thing, ThingWithComp and ThingComp classes. Data to be treated as constant is referenced by "this.def" in Things and "this.props" in ThingComps.
+* Why do ThingDef and Thing both have comps? Well, to confuse you. It makes sense, but basically, one is for CompProperties and the other ThingComps. If you are in a ThingWithComps, use this.comps to get to your instantiated comps. But, if for some reason you want to use this.def.comps to see the XML data for your ThingDef, go for it. Or do this.comps[i].props to get a ThingComp's CompProperties. Or this.parent.def.comps[i]... nevermind... I'll stop.
