@@ -11,8 +11,8 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 ## So you want to...
 * **Add a new Thing to RimWorld** - Add a new ThingDef in XML
 * **Add a new Thing to RimWorld, like an existing one** - Read the Core XML and use an abstract XML def as a Parent
-* **Add a new building or plant** - make sure the category tag is set
-* **Create new functionality of a Thing in RimWorld** - Create c# object and a ThingDef that uses it
+* **Add a new building or plant** - As above, but make sure the category tag is set so your building tag gets used.
+* **Create new functionality of a Thing in RimWorld** - Create c# object and a ThingDef that uses it with &lt;thingClass&gt; pointing to MyNamespace.MyNewClass.
 * **Add new data to a Thing in RimWorld** - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
 * **Change the Core code** - Code injection. See HugsLib.
 * **Change the value of a Core static class** - Code injection, but easier. See HugsLib.
