@@ -3,8 +3,8 @@
 I'm in the process of learning how to do this myself so gimme a bit.
 
 ## TL;DR
-> * Components are two classes: ComponentProperties_X and CompX. 
-> * Put defines in ComponentProperties_X and functionality and local variables in CompX.
+> * A Component X is two classes: ComponentProperties_X and CompX. 
+> * XML defined const data goes into ComponentProperties_X and functionality and local variables in CompX.
 > * The class that uses the Component will find it in `this.comps` and will interpret what the data means to itself.
 
 ## Introduction to Components
