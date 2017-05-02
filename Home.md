@@ -1,4 +1,4 @@
-# Welcome #
+# Welcome
 
 This guide will assist people trying to mod RimWorld. There are many guides out there but with spotting coverage of topics (from thin to outstanding) or at different technical levels. Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
 
@@ -61,4 +61,4 @@ Utility
 
 ## Short Tutorials
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
-  
+* [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
