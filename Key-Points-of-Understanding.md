@@ -1,8 +1,5 @@
 
-### Basics of Modding Approaches
-* Create XML to apply existing functionality in new ways to make new things
-* Create a C# class to make new functionality, which can be applied in XML to ThingDefs.
-* Use Code Injection to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
+
 
 ### XML Key Points
 * Read the Core XML files and other mod XML files to learn. That's it. Nothing better.
