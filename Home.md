@@ -4,13 +4,11 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 
 * [[Getting Started at Modding]]
 * [[Key Points of Understanding]]
+* [[Ticks and Time]]
 
 
 
 
-### Ticks and Time
-* A tick is 1/60th of a second so 60 ticks per second (see [Wiki-Time](http://rimworldwiki.com/wiki/Time)).
-* Ticks come in normal, long and rare intervals. So, callback on Things are Tick(), TickLong() and TickRare() (comps have similar methods). A rare interval is 250 normal ticks and a long interval is 2000 normal ticks. Basically, this means things like plants don't bog the game down calling updates. For your c#, use the longest time possible to optimize the game experience.
 
 ## So you want to...
 * Add a new Thing to RimWorld - Add a new ThingDef in XML
