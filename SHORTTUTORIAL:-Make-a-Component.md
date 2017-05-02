@@ -5,6 +5,9 @@ I'm in the process of learning how to do this myself so gimme a bit.
 ## Introduction to Components
 Components are nice, in that they can be added to a ThingDef for reusable functionality. Examples are CompProperties_Flickable and CompProperties_Refuelable that are used on multiple Things. For Doors, the CompProperties_Flickable means people can't go through them and for other objects, it means they can't be picked up. CompProperties_Refuelable is used by power generators as well as torches as a way to manage fuel to a Thing.
 
+## Learn about Things and ThingsDefs
+Before you go on, you really need to understand [[Things and ThingDefs | SHORTTUTORIAL: Things and ThingDef]] since much of the oddities of Component Duality comes from generating ThingWithComps from ThingDefs. 
+
 ## Component Duality
 If you are only working in XML, your components always have the form of CompProperties_X, with X defining the functionality. Then in XML, you modify the tags to change functionality. If you are developing C#, components are more tricky, because your Thing has to determine how to use the components. As well, you have this duality to deal with. 
 
@@ -15,6 +18,5 @@ Back to the c# class, this is where the Component values are interpreted. So for
 ## Your Thing and Your Component
 
 If you are creating a new Component, you will have three classes to manage: CompProperties_X,  CompX and a class extending Thing or ThingWithComps that has this Component on it.
-
 
 
