@@ -2,6 +2,10 @@
 
 I'm in the process of learning how to do this myself so gimme a bit.
 
+## TL;DR
+* Components are two classes: ComponentProperties_X and CompX. 
+* Put defines in ComponentProperties_X and functionality and local variables in CompX.
+
 ## Introduction to Components
 Components are nice, in that they can be added to a ThingDef for reusable functionality. Examples are CompProperties_Flickable and CompProperties_Refuelable that are used on multiple Things. For Doors, the CompProperties_Flickable means people can't go through them and for other objects, it means they can't be picked up. CompProperties_Refuelable is used by power generators as well as torches as a way to manage fuel to a Thing.
 
@@ -18,5 +22,4 @@ Back to the c# class, this is where the Component values are interpreted. So for
 ## Your Thing and Your Component
 
 If you are creating a new Component, you will have three classes to manage: CompProperties_X,  CompX and a class extending Thing or ThingWithComps that has this Component on it.
-
 
