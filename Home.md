@@ -9,15 +9,15 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 
 
 ## So you want to...
-* Add a new Thing to RimWorld - Add a new ThingDef in XML
-* Add a new Thing to RimWorld, like an existing one - Read the Core XML and use an abstract XML def as a Parent
-* Add a new building or plant - make sure the category tag is set
-* Create new functionality of a Thing in RimWorld - Create c# object and a ThingDef that uses it
-* Add new data to a Thing in RimWorld - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
+* **Add a new Thing to RimWorld** - Add a new ThingDef in XML
+* **Add a new Thing to RimWorld, like an existing one** - Read the Core XML and use an abstract XML def as a Parent
+* **Add a new building or plant** - make sure the category tag is set
+* **Create new functionality of a Thing in RimWorld** - Create c# object and a ThingDef that uses it
+* **Add new data to a Thing in RimWorld** - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
 
 
 ## Short Tutorials
-* [Directory Information]()
-* [Mac Modding HowTo]()
+* [Directory Information]() - WIP
+* [Mac Modding HowTo]() - WIP - I use a Mac, you can too. 
 * [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
