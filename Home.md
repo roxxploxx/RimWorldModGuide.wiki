@@ -4,9 +4,7 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 
 * [[Getting Started at Modding]]
 * [[Key Points of Understanding]]
-* [[Ticks and Time]]
-
-
+* [[Development Gotchas]]
 
 
 
@@ -17,9 +15,6 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 * Create new functionality of a Thing in RimWorld - Create c# object and a ThingDef that uses it
 * Add new data to a Thing in RimWorld - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
 
-## Gotchas - Or, Why is this happening?
-* The Tick callback isn't working - Make sure your XML definition has a tickerType tag
-* I added a new class inheriting from ThingDef (ex. XThingDef) but it isn't showing up in the developer tools when I go to place it. - In XML, don't define it as "&lt;XThingDef&gt;" but as "&lt;ThingDef Class='NAMESPACE.XThingDef'&gt;".
 
 ## Short Tutorials
 * [Directory Information]()
