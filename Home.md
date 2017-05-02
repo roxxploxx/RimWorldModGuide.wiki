@@ -24,7 +24,6 @@ This guide will assist people trying to mod RimWorld, especially those doing mor
 
 
 ### Short Tutorials
-* [Directory Information]() - WIP
-* [Mac Modding HowTo]() - WIP - I use a Mac, you can too. 
+* [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
 * [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
