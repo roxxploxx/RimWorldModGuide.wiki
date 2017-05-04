@@ -29,3 +29,4 @@ Modding is a great way to play RimWorld and to customize it to your needs and jo
 * [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
 * [[Make a Component | SHORTTUTORIAL: Make a Component]] - Make a useful, reusable, nugget of functionality.
+* [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - Extend anything with Component-like functionality.
