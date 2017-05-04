@@ -5,5 +5,9 @@ This adds Component-like functionality to ANY "Verse.Thing" object in the game. 
 <p align="center"><img src="https://raw.githubusercontent.com/roxxploxx/RimWorldModGuide/master/ExtendedComponents.png" width="600" alt="extended thing diagram" /></p>
 
 
+## How To Make an Extended Thing
+
+For now, by example from my code below.
+
 # Download Code
 [Link to code](https://github.com/roxxploxx/RimWorldModGuide/tree/master/ExtendedThingCode)
