@@ -1,0 +1,9 @@
+# ExtendedThing 
+
+This adds Component-like functionality to ANY "Verse.Thing" object in the game. Previously, only 'Verse.ThingWithComps' could have this done. In the example code, I have created a Plant that can have traps like entangling vines or land-mine like functionality.
+
+<p align="center"><img src="https://raw.githubusercontent.com/roxxploxx/RimWorldModGuide/master/ExtendedComponents.png" width="600" alt="extended thing diagram" /></p>
+
+
+# Download Code
+[Link to code](https://github.com/roxxploxx/RimWorldModGuide/tree/master/ExtendedThingCode)
