@@ -3,11 +3,11 @@ Macs can modify XML readily but are severely limited in modding RimWorld because
 ## Before you start...
 * [Here's how to manually install mods](https://ludeon.com/forums/index.php?topic=3549.msg174505#msg174505).
 * RimWorld Steam Installation Directories:
-  * Save Files: ~/Library/Application Support/RimWorld/Saves
-  * Manually Installed Mods Directory : ~/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods
-  * Steam Workshop Mod Storage: ~/Library/Application Support/Steam/steamapps/workshop/content/294100
+  * Save Files: `~/Library/Application Support/RimWorld/Saves`
+  * Manually Installed Mods Directory : `~/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods`
+  * Steam Workshop Mod Storage: `~/Library/Application Support/Steam/steamapps/workshop/content/294100`
     * Note: I think this is a standard location. At runtime, steam loads mods from this directory.
-  * Message, Error and Warning Logs: ~/Library/Logs/Unity/Player.log
+  * Message, Error and Warning Logs: `~/Library/Logs/Unity/Player.log`
 
 
 
