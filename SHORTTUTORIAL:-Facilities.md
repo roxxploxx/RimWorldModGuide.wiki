@@ -1,6 +1,4 @@
-# In Progress (5/7/2017)
-
-> Facilities are what link two items together for some purpose. More Furniture uses this to make file cabinets that connect to benches for more productivity.
+> Facilities are what link two items together for some purpose. For example, the "More Furniture" mod uses this to make file cabinets that connect to research benches for more productivity.
 
 ## Overview
 
