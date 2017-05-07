@@ -1,5 +1,5 @@
 
-## From user "Walking Problems" on Discord
+## From user "Walking Problem" on Discord
 
 creating a new jobdef (or interactiondef, etc...)
 
