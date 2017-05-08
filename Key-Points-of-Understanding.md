@@ -21,4 +21,4 @@
 ## Beyond here is notes to myself about what to learn about. 
 Feel free to suggest a topic to me on Discord.
 
-* Order of initialization needs to be explained: PostMake, SpawnSetup, ExposeData, etc.
+* Order of initialization needs to be explained: PostMake, SpawnSetup, ExposeData, ResolveReferences, etc.
