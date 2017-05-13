@@ -33,3 +33,4 @@ Modding is a great way to play RimWorld and to customize it to your needs and jo
 * [[Facilities | SHORTTUTORIAL: Facilities]] - Facilities link furniture and other items together. ex. lamp and power
 * [[JobDefs | SHORTTUTORIAL: JobDefs]] - a bit about creating them
 * [Color Mask Guide](https://github.com/seraphile/rimshare/wiki/Colouring-in-Images) **[external link - by Sera]** - How RimWorld colors your images
+* [DefPatches](https://gist.github.com/Zhentar/4a1b71cea45b9337f70b30a21d868782) **[external link - by Zhentar]** - Modify existing items with XSLT translations in A17
