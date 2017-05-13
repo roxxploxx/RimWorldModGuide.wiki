@@ -32,3 +32,4 @@ Modding is a great way to play RimWorld and to customize it to your needs and jo
 * [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - Extend anything with Component-like functionality.
 * [[Facilities | SHORTTUTORIAL: Facilities]] - Facilities link furniture and other items together. ex. lamp and power
 * [[JobDefs | SHORTTUTORIAL: JobDefs]] - a bit about creating them
+* [Color Mask Guide] (https://github.com/seraphile/rimshare/wiki/Colouring-in-Images) - by Sera
