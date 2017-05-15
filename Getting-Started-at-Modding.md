@@ -25,7 +25,7 @@ Seriously, there are so many mods, there is generally one, probably of high qual
 
 * [Wiki - Folder Structure](http://rimworldwiki.com/wiki/Modding_Tutorials/Folder_structure)
 * [Ludeon Forum - Modding Help](https://ludeon.com/forums/index.php?board=14.0)
-
+* [RimWorld XML Database](https://github.com/RimWorldMod/RimworldModdingFiles) - xml explained for XML modders 
 ## Step 4: Tutorials by Others
 
 * [(Alpha 15c) How to make a .dll-mod (Power Generation)](https://ludeon.com/forums/index.php?topic=3408.0)
