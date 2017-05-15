@@ -78,7 +78,7 @@ This is the little button that changes where a Pawn or animal is allowed to go. 
 # External Links
 
 * Unity
-https://docs.unity3d.com/ScriptReference/GUI.html
-https://docs.unity3d.com/ScriptReference/Gizmos.html
+  * GUI class (https://docs.unity3d.com/ScriptReference/GUI.html)
+  * Gizmos class (https://docs.unity3d.com/ScriptReference/Gizmos.html) - though RimWorld's Gizmos do not inherit from these
 
-* ![Jecrell's CompSlotLoadable](https://github.com/jecrell/CompSlotLoadable) - for creating powers/items that add a Gizmo to your pawn (ex. Star Wars Force Powers)
+* [Jecrells CompSlotLoadable](https://github.com/jecrell/CompSlotLoadable) - for creating powers/items that add a Gizmo to your pawn (ex. Star Wars Force Powers)
