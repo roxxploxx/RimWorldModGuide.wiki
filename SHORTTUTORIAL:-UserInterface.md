@@ -10,31 +10,34 @@ The RimWorld system of drawing the user interface is a stateful approach where g
 
 # Top Level Classes to Know (and love...maybe?)
 
-* Find (static)- so much utility. This is one big happy and useful global variable storage, where you go to get those classes that do all the work of the UI.
-  * Current (static)- a buddy to Find and so much like it. Find calls Current many times to get the classes it needs. Just use Find so all your dependencies are on one class.
-  * Game - the instance of many of the data structures that are referenced by Find and Current.
-* ReverseDesignatorDatabase - use Find.ReverseDesignatorDatabase.Get<T>() to find a specific Designator.
-* UI - Handy static class with helpful utility functions for the mouse position and UI scale.
-* Root - sets with root is running of either UIRoot_Entry (start of game screens) or UIRoot_Play (actually playing the game). These two extend UIRoot which holds the WindowStack mostly. And shortcut keys.
-* WorldInterface - the UI for when you are showing the globe and managing caravans and such. Lots of stuff under this and probably requires it's own page.
+* **Find** (static)- so much utility. This is one big happy and useful global variable storage, where you go to get those classes that do all the work of the UI.
+  * **Current** (static)- a buddy to Find and so much like it. Find calls Current many times to get the classes it needs. Just use Find so all your dependencies are on one class.
+  * **Game** - the instance of many of the data structures that are referenced by Find and Current.
+* **ReverseDesignatorDatabase** - use Find.ReverseDesignatorDatabase.Get<T>() to find a specific Designator.
+* **UI** - Handy static class with helpful utility functions for the mouse position and UI scale.
+* **Root** - sets with root is running of either UIRoot_Entry (start of game screens) or UIRoot_Play (actually playing the game). These two extend UIRoot which holds the WindowStack mostly. And shortcut keys.
+* **WorldInterface** - the UI for when you are showing the globe and managing caravans and such. Lots of stuff under this and probably requires it's own page.
 
 
 # Things of the GUI
-* WindowStack - Tracks the open windows. Top most is shown and newly created windows are added to it. This includes Dialogs. Created in Verse/UIRoot.
-* Page - a full screen UI such as Page_SelectScenario and Page_SelectStoryteller.
-* Window - opens over the game window, generally used for large interaction such as the work tab, pawn listing and 
-  * Dialog - like Window, but a small window of text or simple interaction during play
-  * FloatMenu
-    * FloatMenuOption
-  * Drawer - ex. MainMenuDrawer - holds windows
-* Tabs - added to Dialogs for opening other Dialogs (ex. 'Character' tab when you have selected a Pawn)
+
+I will try to break each of these out in their own section.
+
+* **WindowStack** - Tracks the open windows. Top most is shown and newly created windows are added to it. This includes Dialogs. Created in Verse/UIRoot.
+* **Page** - a full screen UI such as Page_SelectScenario and Page_SelectStoryteller.
+* **Window** - opens over the game window, generally used for large interaction such as the work tab, pawn listing and 
+  * **Dialog** - like Window, but a small window of text or simple interaction during play
+  * **FloatMenu**
+    * **FloatMenuOption**
+  * **Drawer** - ex. MainMenuDrawer - holds windows
+* **Tabs** - added to Dialogs for opening other Dialogs (ex. 'Character' tab when you have selected a Pawn)
   * Verse/IInspectTabBase, ITabs, WTabs, IInspectPane
-* Widget - graphical interface widgets. ex. button, label, etc.
-* Gizmo - a things shown at the bottom when something is selected. ex. 'Draft', 'Cancel', 'Harvest', 'Activate Lightsaber' 
-  * GizmoGridDrawer - the thing that holds Gizmos at the bottom
-  * Command - a Gizmo - 
-    * Designator - adds function to a Gizmo or UI element
-    * Command_Action - used to do something when a Gizmo is clicked
+* **Widget** - graphical interface widgets. ex. button, label, etc.
+* **Gizmo** - a things shown at the bottom when something is selected. ex. 'Draft', 'Cancel', 'Harvest', 'Activate Lightsaber' 
+  * **GizmoGridDrawer** - the thing that holds Gizmos at the bottom
+  * **Command** - a Gizmo - 
+    * **Designator** - adds function to a Gizmo or UI element
+    * **Command_Action** - used to do something when a Gizmo is clicked
 
 
 # MainTabWindows
