@@ -7,6 +7,8 @@ Modding is a great way to play RimWorld and to customize it to your needs and jo
 * [[Key Points of Understanding]]
 * [[Development Gotchas]]
 
+NOTE: I love feedback, so find me on Discord : Roxxploxx.
+
 
 ## Basics of Modding
 ### Approaches
