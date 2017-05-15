@@ -1,3 +1,8 @@
+# In Progress
+If you're reading this, know that I am currently editing it and adding to it. So, it's a work in progress.
+
+
+
 The RimWorld system of drawing the user interface is a stateful approach where global configuration options are specified and then the widgets themselves are defined, using those options. Most of this occurs in the Widget class and are drawn on Windows and Dialogs (Dialogs being a type of Window, generally used as small displays and not intended as they main focus for the user's task). Tabs sit on Dialogs. The other useful thing to know is Gizmos (and its children Command* and Designator*). Gizmos represent a graphical overlay on the map as well as in most cases some interaction. This includes things like modifying your roof sizes (Designator), selecting a Gizmo to place a building and a Command to change the type of plant to put in a pot.
 
 
@@ -73,4 +78,3 @@ https://docs.unity3d.com/ScriptReference/GUI.html
 https://docs.unity3d.com/ScriptReference/Gizmos.html
 
 * ![Jecrell's CompSlotLoadable](https://github.com/jecrell/CompSlotLoadable) - for creating powers/items that add a Gizmo to your pawn (ex. Star Wars Force Powers)
-
