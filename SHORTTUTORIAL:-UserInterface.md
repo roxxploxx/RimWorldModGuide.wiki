@@ -1,5 +1,5 @@
-# In Progress
-If you're reading this, know that I am currently editing it and adding to it. So, it's a work in progress.
+
+> **UNDER CONSTRUCTION** - If you're reading this, know that I am currently editing it and adding to it. So, it's a work in progress.
 
 
 
@@ -46,7 +46,11 @@ Ok, that bar of tabs at the bottom of the screen when you play... Architect, Wor
 Ok, that probably isn't much use to you if you want to add GUI elements to your Mod, but it's interesting to know.
 
 
+# Gizmos
 
+This is where the fun is at.
+
+![Gizmos along with Commands and Designators make up the non-widget-based interaction of the GUI.](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/Gizmos.png?raw=true)
 
 
 # WindowStack
