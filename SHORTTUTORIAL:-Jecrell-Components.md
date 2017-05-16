@@ -83,9 +83,9 @@ These mods are so useful, I had to make a tutorial on them
     </ThingDef>
 ````
 
-**&lt;MySlotDef&gt** - (see SlotVampHeal above) - Your created slot.
+**&lt;MySlotDef&gt;** - (see SlotVampHeal above) - Your created slot.
 
-**&lt;SlottedThing&gt** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
+**&lt;SlottedThing&gt;** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
 
 **&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
 
