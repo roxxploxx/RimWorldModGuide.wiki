@@ -74,18 +74,19 @@ These mods are so useful, I had to make a tutorial on them
                     <MoveSpeed>2.0</MoveSpeed>
                     <GlobalLearningFactor>1.5</GlobalLearningFactor>
                 </statModifiers>
-                <defensiveHealChance>
+                <vampiricHealthChance>
                     <chance>1.0</chance>
                     <woundLimit>7</woundLimit>
-                </defensiveHealChance>
+                </vampiricHealthChance>
             </li>
         </comps>
     </ThingDef>
 ````
 
-**<MySlotDef>** - (see SlotVampHeal above) - Your created slot.
-**<SlottedThing> ** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
-**<SlotFiller> ** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
+**&lt;MySlotDef&gt** - (see SlotVampHeal above) - Your created slot.
 
+**&lt;SlottedThing&gt** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
+
+**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
 
 
