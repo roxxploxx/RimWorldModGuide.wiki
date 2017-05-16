@@ -28,7 +28,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 ### Short Tutorials
 * [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
-* [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef]] - How are objects/classes/comps handled?  
+* [[Things and ThingDef | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
 * [[Make a Component | SHORTTUTORIAL: Make a Component]] - Make a useful, reusable, nugget of functionality.
 * [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - Extend anything with Component-like functionality.
