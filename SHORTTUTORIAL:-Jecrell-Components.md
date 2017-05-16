@@ -30,6 +30,12 @@ These mods are so useful, I had to make a tutorial on them
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
 
 
+**&lt;MySlotDef&gt;** - (see SlotVampHeal above) - Your created slot.
+
+**&lt;SlottedThing&gt;** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
+
+**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
+
 **SlotLoadableDef / SlotLoadable** - This ThingDef/Thing duo in XML is used to create a Slot that can be added to a SlottedThing and filled by a Slottable (i.e. the slottableThingdefs).
 
 ````
@@ -60,7 +66,9 @@ These mods are so useful, I had to make a tutorial on them
 </ThingDef>
 ````
 
-**CompProperties_SlottedBonus / CompSlottedBonus** - Stores the bonuses of the Slottable item. When the Slottable is added to a Slot on a SlottedThing, the slotted bonuses will be added. NOTE: in this example, the MoveSpeed and GlobalLearningFactor will not be used since they are not in the StatCategoryDefOf.Weapon. 
+**CompProperties_SlottedBonus / CompSlottedBonus** - Stores the bonuses of the Slottable item. When the Slottable is added to a Slot on a SlottedThing, the slotted bonuses will be added. 
+
+> NOTE: in this example, the MoveSpeed and GlobalLearningFactor will not be used since they are not in the StatCategoryDefOf.Weapon. 
 
 ````
     <ThingDef ParentName="SlottableTestBase">
@@ -83,10 +91,5 @@ These mods are so useful, I had to make a tutorial on them
     </ThingDef>
 ````
 
-**&lt;MySlotDef&gt;** - (see SlotVampHeal above) - Your created slot.
-
-**&lt;SlottedThing&gt;** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
-
-**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
 
 
