@@ -30,6 +30,62 @@ These mods are so useful, I had to make a tutorial on them
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
 
 
+**SlotLoadableDef / SlotLoadable** - This ThingDef/Thing duo in XML is used to create a Slot that can be added to a SlottedThing and filled by a Slottable (i.e. the slottableThingdefs).
+
+````
+    <ThingDef Class="CompSlotLoadable.SlotLoadableDef">
+        <defName>SlotVampHeal</defName>
+        <thingClass>CompSlotLoadable.SlotLoadable</thingClass>
+        <Label>vampiric</Label>
+        <slottableThingDefs>
+            <li>MeleeWeapon_Gem</li>
+        </slottableThingDefs>
+        <doesChangeStats>true</doesChangeStats>
+    </ThingDef>
+````
+
+**CompProperties_SlotLoadable / CompSlotLoadable** - This component is added to a SlottedThing (MeleeWeapon_SlottedKnife below) and shows which slots are on the SlottedThing. Notice how MeleeWeapon_SlottedKnife has SlottableTestBase as a parent. Most weapons and apparel inherit from Thing and not ThingDef, which is required to have <comps> tags. So, you'll have to change your Thing hierarchy. 
+
+````
+<ThingDef ParentName="SlottableTestBase">
+    <defName>MeleeWeapon_SlottedKnife</defName>
+    <label>slotted knife</label>
+    <description>A test of slots </description>
+    <tickerType>Normal</tickerType>
+    <comps>
+        <li Class="CompSlotLoadable.CompProperties_SlotLoadable">
+            <slots><li>SlotVampHeal</li></slots>
+        </li>
+    </comps>
+</ThingDef>
+````
+
+**CompProperties_SlottedBonus / CompSlottedBonus** - Stores the bonuses of the Slottable item. When the Slottable is added to a Slot on a SlottedThing, the slotted bonuses will be added. NOTE: in this example, the MoveSpeed and GlobalLearningFactor will not be used since they are not in the StatCategoryDefOf.Weapon. 
+
+````
+    <ThingDef ParentName="SlottableTestBase">
+        <defName>MeleeWeapon_Gem</defName>
+        <label>gem for slot</label>
+        <description>A gem with stats.</description>
+        <tickerType>Normal</tickerType>
+        <comps>
+            <li Class="CompSlotLoadable.CompProperties_SlottedBonus">
+                <statModifiers>
+                    <MoveSpeed>2.0</MoveSpeed>
+                    <GlobalLearningFactor>1.5</GlobalLearningFactor>
+                </statModifiers>
+                <defensiveHealChance>
+                    <chance>1.0</chance>
+                    <woundLimit>7</woundLimit>
+                </defensiveHealChance>
+            </li>
+        </comps>
+    </ThingDef>
+````
+
+**<MySlotDef>** - (see SlotVampHeal above) - Your created slot.
+**<SlottedThing> ** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
+**<SlotFiller> ** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
 
 
 
