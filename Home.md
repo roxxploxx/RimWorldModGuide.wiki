@@ -14,7 +14,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 ### Approaches
 * **Easy:** Create XML to apply existing functionality in new ways to make new things
 * **Easy if can code:** Create a C# class to make new functionality, which can be applied in XML to ThingDefs.
-* **Harder:** Use Code Injection to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
+* **Harder:** Use Harmony to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
 
 ### So you want to...
 * **Add a new Thing to RimWorld** - Add a new ThingDef in XML
@@ -22,8 +22,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 * **Add a new building or plant** - As above, but make sure the category tag is set so your building tag gets used.
 * **Create new functionality of a Thing in RimWorld** - Create c# object and a ThingDef that uses it with &lt;thingClass&gt; pointing to MyNamespace.MyNewClass.
 * **Add new data to a Thing in RimWorld** - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
-* **Change the Core code** - Code injection. See HugsLib.
-* **Change the value of a Core static class** - Code injection, but easier. See HugsLib.
+* **Change the Core code or a value** - Code injection. See HugsLib and Harmony.
 
 
 ### Short Tutorials
