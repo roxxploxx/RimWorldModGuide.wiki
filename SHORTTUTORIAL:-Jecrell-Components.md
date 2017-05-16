@@ -30,11 +30,11 @@ These mods are so useful, I had to make a tutorial on them
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
 
 
-**&lt;MySlotDef&gt;** - (see SlotVampHeal above) - Your created slot.
+**&lt;MySlotDef&gt;** - (see SlotVampHeal) - Your created slot.
 
-**&lt;SlottedThing&gt;** - (see MeleeWeapon_SlottedKnife above) - Your created thing.
+**&lt;SlottedThing&gt;** - (see MeleeWeapon_SlottedKnife) - Your created thing.
 
-**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem above) - Your created thing that goes into a slot.
+**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem) - Your created thing that goes into a slot.
 
 **SlotLoadableDef / SlotLoadable** - This ThingDef/Thing duo in XML is used to create a Slot that can be added to a SlottedThing and filled by a Slottable (i.e. the slottableThingdefs).
 
