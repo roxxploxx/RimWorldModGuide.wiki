@@ -26,7 +26,7 @@ These mods are so useful, I had to make a tutorial on them
 
 > Github Location: [jecrell/CompSlotLoadable](https://github.com/jecrell/CompSlotLoadable)
 
-![A diagram of the major classes](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompSlotLoadablea.png?raw=true)
+![A diagram of the major classes](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompSlotLoadable.png)
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
 
 
