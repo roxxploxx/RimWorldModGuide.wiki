@@ -25,8 +25,8 @@ These mods are so useful, I had to make a tutorial on them
 "Allows modders to create slotted items that can be loaded with various items (ammo, crystals, Diablo style melee stat boosters, you name it)."
 
 > Github Location: [jecrell/CompSlotLoadable](https://github.com/jecrell/CompSlotLoadable)
-> Github Location: [roxxploxx/CompSlotLoadable](https://github.com/roxxploxx/CompSlotLoadable)
-> NOTE: This guide is on the roxxploxx fork, which will probably be incorporated into jecrell's soon.
+
+> Github Location: [roxxploxx/CompSlotLoadable](https://github.com/roxxploxx/CompSlotLoadable) NOTE: This guide is on this fork, which will probably be incorporated into jecrell's soon.
 
 ![A diagram of the major classes](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompSlotLoadable.png)
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
