@@ -14,7 +14,7 @@ Seriously, there are so many mods, there is generally one, probably of high qual
 * [RimWorld Wiki - Modding](http://rimworldwiki.com/wiki/Modding)
 * [RimWorld Wiki - Modding Tutorials](http://rimworldwiki.com/wiki/Modding_Tutorials)
 * [RimWorld Forum - Modding Help](https://ludeon.com/forums/index.php?board=14.0)
-
+* Tynan's Readme.txt in your Rimworld directory (in RimWorldMac.app for Mac people)
 
 ## Step 3: One Time Reads
 
