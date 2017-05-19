@@ -1,7 +1,7 @@
 
-> # Harmony is a way to non-destructively (mostly) inject code into an existing DLL. This allows us RimWorld modders to augment existing code of Tynan's.
+> # Harmony is a way to non-destructively (mostly) inject code into an existing DLL. This allows us RimWorld modders to reach into and augment the existing code of Tynan's.
 
-> It is hard to understand, but easy to use once you get it. Except for the exceptional cases; they'll screw with you.
+> Harmony is hard to understand, but easy to use once you get it. Except for the exceptional cases; they'll screw with you.
 
 ---
 
