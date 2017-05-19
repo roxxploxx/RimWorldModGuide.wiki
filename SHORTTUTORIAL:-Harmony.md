@@ -15,7 +15,7 @@
 * Harmony is great to run code before (Prefix) or after (Postfix) an existing method. Usually this is all you need. 
   * This doesn't change existing functionality (i.e. other mods), and can run in parallel with other Harmony patches. 
 * Harmony can transpile code to inject code INSIDE an existing method... but don't do this as it can impact existing code and (unless you're a pro) it's just a PITA.
-* You can use regular coding styles or [Attributes](https://msdn.microsoft.com/en-us/library/z0w1kczw(v=vs.100).aspx) to perform Harmony's magic. 
+* You can use [Attributes](https://msdn.microsoft.com/en-us/library/z0w1kczw(v=vs.100).aspx) to perform Harmony's magic but I am not showing that here (kinda seems like a PITA except for power users).
 
 
 ## Simple Example
