@@ -27,6 +27,8 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 ## Short Tutorials
 
+These tutorials are meant to get you up and running with the topics. They are not comprehensive but after going through them, you should be able to figure the rest of it out. Basically, this is what I needed to know before I could do anything useful on this topic...
+
 ### Basics and Good-To-Knows
 * [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
 * [[Things and ThingDef and Components | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
