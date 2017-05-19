@@ -60,6 +60,19 @@ namespace UnificaMagica
 }
 ````
 
+## Gotchas
+
+* **this** in a method is handled by the static prefix/postfix method having the 1st parameter be the '__instance' of the type of the class that is being targeted.
+  * `static void Method_PostFix(TargetClass __instance, ... ) { ... }` 
+* Return values of the TargetMethod are handled by a ref to the __result parameter of the type of the TargetMethod's return type
+  * If target method is `int Bar(float a, string b)` in class `Foo`, the Postfix is:
+  * `static void Bar_PostFix(Foo __instance, float a, string b, ref int __result);`
+    * NOTE: `Bar_Postfix` does not have to be the name of the method, as it can be whatever you want it to be.  
+* Prefix methods ref all parameters
+  * If target method is `int Bar(float a, string b)` in class `Foo`, the PreFix is:
+  * `static void Bar_Prefix(Foo __instance, ref float a, ref string b);`
+    * NOTE: the use of refs for parameters
+
 
 ## Further Steps of Learning
 
