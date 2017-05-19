@@ -1,23 +1,24 @@
 
-> Harmony is a way to non-desctructively (mostly) inject code into an existing DLL. 
+> # Harmony is a way to non-desctructively (mostly) inject code into an existing DLL. 
 
-It is hard to understand, but easy to use once you get it. Except for the exceptional cases; they'll screw with you.
+> It is hard to understand, but easy to use once you get it. Except for the exceptional cases; they'll screw with you.
+
+---
 
 # Links
 
 * Get It: https://github.com/pardeike/Harmony
 * Wiki : https://github.com/pardeike/Harmony/wiki
-* Examples:
-  * https://pastebin.com/ZBTydW18
 
 # How To Use
 
-* Harmony is great to run code before or after (Prefix/Postfix) an existing method. Usually this is all you need. Because it doesn't change code, and can run in parallel with other Harmony patches. 
+* Harmony is great to run code before (Prefix) or after (Postfix) an existing method. Usually this is all you need. 
+  * This doesn't change existing functionality (i.e. other mods), and can run in parallel with other Harmony patches. 
 * Harmony can transpile code to inject code INSIDE an existing method... but don't do this as it can impact existing code and (unless you're a pro) it's just a PITA.
-* You can use [Attributes](https://msdn.microsoft.com/en-us/library/z0w1kczw(v=vs.100).aspx) or regular coding to perform Harmony's magic. 
+* You can use regular coding styles or [Attributes](https://msdn.microsoft.com/en-us/library/z0w1kczw(v=vs.100).aspx) to perform Harmony's magic. 
 
 
-## Example
+## Simple Example
 
 Here's a simple case. I added a skill to RimWorld and now it doesn't show because the screen is too small. So, I want to make the screen change size based on the number of Skills in the game:
 
@@ -60,13 +61,13 @@ namespace UnificaMagica
 ````
 
 
-## Further Steps
+## Further Steps of Learning
 
 * Read the Harmony wiki page on patching: [Patching](https://github.com/pardeike/Harmony/wiki/Patching)
   * especially read the bullet point lists at the bottom
 * There is a ton of syntactic sugar via C#'s Attributes that Harmony uses: [About Harmony Attributes](https://github.com/pardeike/Harmony/wiki/Target-Method-Annotations).
 * Because methods can be overloaded (i.e. method names with different types of parameters), the Type.GetMethod(...) call can throw exceptions because of multiple matches. [So, you specify the parameters as shown here](https://msdn.microsoft.com/en-us/library/6hy0h0z1(v=vs.90).aspx). 
-* Now, just read the [Wiki again](https://github.com/pardeike/Harmony/wiki)
+* Now, just read the [Wiki again](https://github.com/pardeike/Harmony/wiki).
 * If you really think you understand this, figure this code example out from spdskatr:
 
 ````
@@ -177,5 +178,4 @@ namespace Swimming
     }
 }
 ````
-
 
