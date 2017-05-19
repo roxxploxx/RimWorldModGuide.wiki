@@ -8,8 +8,8 @@
 # Links
 
 * Install via HugsLib: https://github.com/UnlimitedHugs/RimworldHugsLib
-* Get It: https://github.com/pardeike/Harmony
-* Wiki : https://github.com/pardeike/Harmony/wiki
+  * Or, direct link to Harmony: https://github.com/pardeike/Harmony
+* Other help pages: [Harmony's Wiki](https://github.com/pardeike/Harmony/wiki) [HugsLib Wiki](https://github.com/UnlimitedHugs/RimworldHugsLib/wiki/Introduction-to-Patching)
 
 # How To Use
 
