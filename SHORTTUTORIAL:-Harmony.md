@@ -9,9 +9,9 @@
 
 * Install via HugsLib: https://github.com/UnlimitedHugs/RimworldHugsLib
   * Or, direct link to Harmony: https://github.com/pardeike/Harmony
-* Other help pages: [Harmony's Wiki](https://github.com/pardeike/Harmony/wiki) [HugsLib Wiki](https://github.com/UnlimitedHugs/RimworldHugsLib/wiki/Introduction-to-Patching)
+* Other help pages: [Harmony's Wiki](https://github.com/pardeike/Harmony/wiki) and the [HugsLib Wiki](https://github.com/UnlimitedHugs/RimworldHugsLib/wiki/Introduction-to-Patching)
 
-# How To Use
+# High Level Understanding
 
 * Harmony is great to run code before (Prefix) or after (Postfix) an existing method. Usually this is all you need. 
   * This doesn't change existing functionality (i.e. other mods), and can run in parallel with other Harmony patches. 
@@ -21,7 +21,7 @@
 
 ## Simple Example
 
-Here's a simple case. I added a skill to RimWorld and now it doesn't show because the screen is too small. So, I want to make the screen change size based on the number of Skills in the game:
+Here's a simple case that you can copy and paste to your code and get started with. This code example was created because I added a skill to RimWorld and now it doesn't show because the screen is too small. So, I want to make the screen change size based on the number of Skills in the game:
 
 ````csharp
 using Harmony;
@@ -61,7 +61,9 @@ namespace UnificaMagica
 }
 ````
 
-## Gotchas
+# Mid Level Understanding
+
+The above example and these points will get you to the next level of understanding of Harmony. 
 
 * **this** in a method is handled by the static prefix/postfix method having the 1st parameter be the '__instance' of the type of the class that is being targeted.
   * `static void Method_PostFix(TargetClass __instance, ... ) { ... }` 
@@ -75,7 +77,9 @@ namespace UnificaMagica
     * NOTE: the use of refs for parameters
 
 
-## Further Steps of Learning
+## Deeper Levels of Understanding
+
+Ok, you should now know enough to understand these other resources. Enjoy!
 
 * Read the Harmony wiki page on patching: [Patching](https://github.com/pardeike/Harmony/wiki/Patching)
   * especially read the bullet point lists at the bottom
