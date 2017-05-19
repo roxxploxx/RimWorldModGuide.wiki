@@ -37,3 +37,4 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 * [[Jecrell's Components | SHORTTUTORIAL: Jecrell Components]] - **in progress** a tutorial on jecrell's CompSlotLoadable, CompAbiltyUser, CompActivableEffect
 * [Color Mask Guide](https://github.com/seraphile/rimshare/wiki/Colouring-in-Images) **[external link - by Sera]** - How RimWorld colors your images
 * [DefPatches](https://gist.github.com/Zhentar/4a1b71cea45b9337f70b30a21d868782) **[external link - by Zhentar]** - Modify existing items with XSLT translations in A17
+* [[Harmony | SHORTTUTORIAL: Harmony]] - Using harmony for non-destructive detouring of code... i.e. modify existing RimWorld code.
