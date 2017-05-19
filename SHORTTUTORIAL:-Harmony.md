@@ -7,6 +7,7 @@
 
 # Links
 
+* Install via HugsLib: https://github.com/UnlimitedHugs/RimworldHugsLib
 * Get It: https://github.com/pardeike/Harmony
 * Wiki : https://github.com/pardeike/Harmony/wiki
 
@@ -78,6 +79,7 @@ namespace UnificaMagica
 
 * Read the Harmony wiki page on patching: [Patching](https://github.com/pardeike/Harmony/wiki/Patching)
   * especially read the bullet point lists at the bottom
+* Read the HugsLib wiki page on patching: [Patching](https://github.com/UnlimitedHugs/RimworldHugsLib/wiki/Introduction-to-Patching)
 * There is a ton of syntactic sugar via C#'s Attributes that Harmony uses: [About Harmony Attributes](https://github.com/pardeike/Harmony/wiki/Target-Method-Annotations).
 * Because methods can be overloaded (i.e. method names with different types of parameters), the Type.GetMethod(...) call can throw exceptions because of multiple matches. [So, you specify the parameters as shown here](https://msdn.microsoft.com/en-us/library/6hy0h0z1(v=vs.90).aspx). 
 * Now, just read the [Wiki again](https://github.com/pardeike/Harmony/wiki).
