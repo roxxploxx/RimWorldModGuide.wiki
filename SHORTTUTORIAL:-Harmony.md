@@ -22,7 +22,7 @@
 
 Here's a simple case. I added a skill to RimWorld and now it doesn't show because the screen is too small. So, I want to make the screen change size based on the number of Skills in the game:
 
-````
+````csharp
 using Harmony;
 using RimWorld;
 using System.Collections.Generic;
@@ -70,7 +70,7 @@ namespace UnificaMagica
 * Now, just read the [Wiki again](https://github.com/pardeike/Harmony/wiki).
 * If you really think you understand this, figure this code example out from spdskatr:
 
-````
+````csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -178,4 +178,3 @@ namespace Swimming
     }
 }
 ````
-
