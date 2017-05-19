@@ -129,7 +129,11 @@ namespace MyNamespace
 </ThingDefs>
 ````
 
+4. To cover:
 
+* loading values from file
+* look at the Star Wars for examples
+* defining new Abilities in C# code
 
 
 
@@ -215,4 +219,3 @@ namespace MyNamespace
         </comps>
     </ThingDef>
 ````
-
