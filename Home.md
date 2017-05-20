@@ -46,12 +46,7 @@ These tutorials are meant to get you up and running with the topics. They are no
 * **Add Abilities to Pawns** - Jecrell has done some great work putting these drop-in DLLs together for us
   * [[CompSlotLoadable | SHORTUTORIAL: CompSlotLoadable]] - add slots to items (i.e. gems, ammo, etc.)
   * [[CompAbilityUser | SHORTUTORIAL: CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
-  * CompActivatableEffect - Add items with effects that can be turned on/off. ex. activate lightsabers
-  * [[Jecrell's Components | SHORTTUTORIAL: Jecrell Components]] - **in progress** a tutorial on jecrell's CompSlotLoadable, CompAbiltyUser, CompActivableEffect
-
-  
-
-
+  * [[CompActivatableEffect | SHORTTUTORIAL: CompActivableEffect]]- Add items with effects that can be turned on/off. ex. activate lightsabers
 * [[WorldComponent and GameComponent | SHORTTUTORIAL: WorldComponent and GameComponent]] - **in progress** Add map behaviors.
 
 
