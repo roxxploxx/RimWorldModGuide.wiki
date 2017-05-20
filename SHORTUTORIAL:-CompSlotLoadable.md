@@ -7,12 +7,11 @@
 ![A diagram of the major classes](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompSlotLoadable.png)
 >NOTE: Currently this is weapon-oriented so don't try to add stats that don't fit in the StatCategoryDefOf.Weapon. I have a green light from jecrell to refactor this so stay tuned.
 
+**&lt;SlottedThing&gt;** - (see MeleeWeapon_Knife_Warrior_Slot in XML below) - Your thing with a slot.
 
-**&lt;MySlotDef&gt;** - (see SlotWarriorGem) - Your created slot.
+**&lt;MySlotDef&gt;** - (see SlotWarriorGem in XML below) - Your newly created slot.
 
-**&lt;SlottedThing&gt;** - (see MeleeWeapon_Knife_Warrior_Slot) - Your created thing.
-
-**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem_Berserker) - Your created thing that goes into a slot.
+**&lt;SlotFiller&gt;** - (see MeleeWeapon_Gem_Berserker in XML below) - Your newly created thing that goes into a slot.
 
 **SlotLoadableDef / SlotLoadable** - This ThingDef/Thing duo in XML is used to create a Slot that can be added to a SlottedThing and filled by a Slottable (i.e. the slottableThingdefs).
 
