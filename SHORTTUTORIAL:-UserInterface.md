@@ -46,6 +46,8 @@ Ok, that bar of tabs at the bottom of the screen when you play... Architect, Wor
 
 ![MainTabWindow and how it draws itself and the selected item.](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/MainTabs.png?raw=true)
 
+Note that MainTabWindow_Inspect is where all the magic happens when you select something. It uses InspectPaneFiller to draw the actual readout for a Pawn or Thing (i.e. name, health, area widgets) and InspectPane and InspectPaneUtility.
+
 Ok, that probably isn't much use to you if you want to add GUI elements to your Mod, but it's interesting to know.
 
 
