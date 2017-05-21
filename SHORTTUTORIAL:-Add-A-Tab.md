@@ -1,6 +1,19 @@
 # !In Progress!
 
-# Create the ITab_X
+An Tab (an ITab to be precise) is a small button element that adorns the top of a selected item's display (FYI, this is the MainTabWindow_Inspect class). When a Pawn is selected, the ITabs are "Social", "Gear", "Character", etc. 
+
+![ITabs adorn the tops of the MainTabWindow_Inspect](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/PawnSelected.png)
+
+# Create an ITab
+
+If you want to create your own Tabs to display when your created thing `X` is selected, follow these three steps:
+
+* Create the ITab_X 
+* Create the XCardUtility - to draw the UI elements
+* Add the ITab to your ThingDef
+
+
+## Create the ITab_X
 
 ITabs are the framework where UI elements are placed. RimWorld calls the things on the ITab Cards. So, you need an ITab_X (where X is FireHose if you are making a tab to show when fire hoses are selected) and on that you'll place a Card.
 
@@ -43,7 +56,7 @@ namespace MyNamespace
 }
 ````
 
-# Create the XCardUtility
+## Create the XCardUtility
 
 The XCardUtility class is a class that draws the content of the Tab. It uses all the UI elements of the Widget class.
 
@@ -73,7 +86,7 @@ namespace MyNamespace
 ````
 
 
-# Instantiate the ITab in ThingDef
+## Add the ITab to your ThingDef
 
 Add this line to your XML definition of your thing in RimWorld. This adds the ITab to the ThingDef.
 
