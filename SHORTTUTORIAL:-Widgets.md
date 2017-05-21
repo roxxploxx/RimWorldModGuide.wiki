@@ -2,11 +2,11 @@
 
 > RimWorld Widgets are the graphical user interface controls that you use throughout the game. 
 
-Important Things To Know:
+**Important Things To Know:**
 * Unlike most UI programming these days, RimWorld.Widgets are not declarative! Other UI system like HTML have you declare a button and all the repaint and redraw functionality is handled by the widget. In RimWorld, your drawing of the widgets is occurring while handling events so you are not dealing with callback handling.
 * RimWorld's Widgets sit on top of the [Unity GUI scripting](https://docs.unity3d.com/ScriptReference/GUI.html).
 
-Quick Impressions:
+**Quick Impressions:**
 * Using RimWorld Widgets ensures that all your controls look like the rest of RimWorld. 
 * In general, RimWorld has a ton of widgets so you should famliarize yourself with the Verse.Widgets class.
 
