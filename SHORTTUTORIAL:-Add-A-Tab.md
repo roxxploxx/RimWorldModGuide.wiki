@@ -1,4 +1,3 @@
-# !In Progress!
 
 > A **Tab (an ITab class)** is a small button element that adorns the inspection window of the selected item (the MainTabWindow_Inspect class). 
 
