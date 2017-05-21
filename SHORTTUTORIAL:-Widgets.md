@@ -10,8 +10,9 @@
 * Using RimWorld Widgets ensures that all your controls look like the rest of RimWorld. 
 * In general, RimWorld has a ton of widgets so you should famliarize yourself with the Verse.Widgets class.
 
+# UI
 
-# Widget Types
+## Widget Types
 
 
 
@@ -78,3 +79,7 @@ ToUVRect, DrawTexturePart
 The `Event` is a global class that from the [UnityEngine](https://docs.unity3d.com/ScriptReference/Event.html). Calling Event.get_current() will give you the currently operating event, from which you can get_keyCode() or get_type(). 
 
 Here is a listing of the types: [UnityEngine EventType](https://docs.unity3d.com/ScriptReference/EventType.html). The numbers in RimWorld start at zero and increment, so MouseDown is 0, MouseUp is 1, KeyDown is 4, ScrollWheel is 6, etc. 
+
+## Helpers
+
+* ListingStandard - helps to organize widget layout
