@@ -10,7 +10,6 @@
 * Using RimWorld Widgets ensures that all your controls look like the rest of RimWorld. 
 * In general, RimWorld has a ton of widgets so you should famliarize yourself with the Verse.Widgets class.
 
-# UI
 
 ## Widget Types
 
