@@ -1,21 +1,23 @@
 # !In Progress!
 
-An Tab (an ITab to be precise) is a small button element that adorns the top of a selected item's display (FYI, this is the MainTabWindow_Inspect class). When a Pawn is selected, the ITabs are "Social", "Gear", "Character", etc. 
+> A **Tab (an ITab class)** is a small button element that adorns the inspection window of the selected item (the MainTabWindow_Inspect class). 
 
-![ITabs adorn the tops of the MainTabWindow_Inspect](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/PawnSelected.png)
+Below, the ITabs are "Social", "Gear", "Character", etc. 
+
+<img src="https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/PawnSelected.png" width=600 />
 
 # Create an ITab
 
-If you want to create your own Tabs to display when your created thing `X` is selected, follow these three steps:
+If you want to create your own Tabs for your created Thing `X`, follow these three steps:
 
-* Create the ITab_X 
-* Create the XCardUtility - to draw the UI elements
-* Add the ITab to your ThingDef
+* Create the ITab_X C# class
+* Create the XCardUtility C# class to draw the UI elements
+* Add the ITab to your X's ThingDef in XML
 
 
 ## Create the ITab_X
 
-ITabs are the framework where UI elements are placed. RimWorld calls the things on the ITab Cards. So, you need an ITab_X (where X is FireHose if you are making a tab to show when fire hoses are selected) and on that you'll place a Card.
+ITabs open when selected and display their Card's UI elements. So, you need an ITab_X class and on that you'll draw UI elements with a XCardUtility.
 
 ````csharp
 using RimWorld;
@@ -58,7 +60,7 @@ namespace MyNamespace
 
 ## Create the XCardUtility
 
-The XCardUtility class is a class that draws the content of the Tab. It uses all the UI elements of the Widget class.
+The XCardUtility class is a class that draws the content of the ITab. It uses all the UI elements of the Widget class.
 
 ````csharp
 using RimWorld;
@@ -88,7 +90,7 @@ namespace MyNamespace
 
 ## Add the ITab to your ThingDef
 
-Add this line to your XML definition of your thing in RimWorld. This adds the ITab to the ThingDef.
+Add this line to your XML definition of your Thing in XML. If you skip this step, your ITab will exist but will never be connected with your Thing X!
 
 ````xml
 <inspectorTabs>
