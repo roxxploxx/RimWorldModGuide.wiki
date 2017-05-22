@@ -87,12 +87,10 @@ Assemblies/%.dll :
 ```
 * When editing source code using whatever editor (Mac or Windows 10), recompile in Windows 10.
   * The files are shared across OSes so no reason to copy/paste anything.
-* To make a package, after changing XML or recompiling code, run the make command: `make checks copyover`
+* To make a package, after changing XML or recompiling code, run the make command: `make install`
   * Be sure to watch the output as this runs an XML format checker to catch simple parse errors.
-  * You now have a package, but it isn't installed.
-* To install your package, run the make command: `make install`
   * Now it is installed in the Mods directory of RimWorld.
 * Reload the Mod:
-  * Restart RimWorld
+  * Restart RimWorld or 'make run' for a quick start.
   * Or, close the running game, click 'Mods' and reorder two mods that have an order that doesn't matter. It will reload all mods for you and save restarting the game. Might not work in all cases, but it's faster.
 * To reload a save game faster, create a save game that only generates 5% of the world and the smallest map possible (select advanced options when selecting a place to start your colony on the world map).
