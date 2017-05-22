@@ -17,53 +17,73 @@ Macs can modify XML readily but are severely limited in modding RimWorld because
 /$ModHome
   |--- Makefile
   |--- /MyModName - a directory that follows the [default mod structure](http://rimworldwiki.com/wiki/Modding)
-  |--- /v1 - set up your Visual Studio development here
-  | |--- mod.csproj - project definition in VisualStudio
-  | \--- /MyModName - your source code
+  |--- /MyOtherModName- etc.
   |--- /Images - my working directory for textures (Gimp, Photoshop, etc)
   |--- /RimWorldSrc - Where I placed my disassembled RimWorld code
-  |--- /Releases - Where I archive releases that I put into Github
-  |--- doc,excel - notes on how I am planning my mod
+  \--- /Releases - Where I archive releases that I put into Github
 ```
+  * Note that I add a `Hidden` directory to my MyModName folder to store things like planning documents and raw image files. These won't be copied by the makefile below as part of the local module folder.
 * Virtualize Microsoft Visual Studio on Windows 10 with [VirtualBox](http://www.virtualbox.org).
   * Wasn't hard to set up and Visual Studio is free now. 
 * In Windows 10, decompile the source code so you can read it.
   * [use ILSpy](http://rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
 * In Mac OS, Share the $ModHome directory via the VirtualBox 'Shared Folders' configuration. It shows up as drive e: for me in Windows 10.
-* In Mac OS, set up the Makefile to automate tasks
+* In Mac OS, set up the Makefile to automate tasks:
 ```
-MODSDIR=$(HOME)/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods
+RIMWORLDAPPHOME=$(HOME)/Library/Application\ Support/Steam/steamapps/common/RimWorld/RimWorldMac.app
+MODSDIR=$(RIMWORLDAPPHOME)/Mods
+ASSEMBLYDLL=$(RIMWORLDAPPHOME)/Contents/Resources/Data/Managed/Assembly-CSharp.dll
 
-MODNAME=MyModName
+LOGFILE=$(HOME)/code/RimWorldMods/output_log.txt
+LASTLOGFILE=$(HOME)/code/RimWorldMods/output_log.last.txt
 
-#.Phony : install checks copyover
+MODS=<MyModName> <MyModName2> <etc> 
+
+.Phony : install
 
 all:
-    @echo " use 'make checks copyover install'"
-    @echo "  or, make a release"
-
-copyover : 
-    @echo "making $@..."
-    @cp v1/$(MODNAME)/obj/Debug/$(MODNAME).dll ./$(MODNAME)/Assemblies/.
-    @echo "   ...done"
+    @echo " make 'checks', 'install', 'release' or 'run'"
+    @echo
 
 checks : 
     @echo "making $@..."
     $(shell find ./ -type f -name "*.xml" -print0 | xargs -0 xmllint --noout)
     @echo "   ...done"
 
-install: 
+install: checks $(MODS)
+
+release: install
     @echo "making $@..."
-    @rm -Rf "$(MODSDIR)/$(MODNAME)"
-    @mkdir "$(MODSDIR)/$(MODNAME)"
-    @cp -r "$(MODNAME)" "$(MODSDIR)"
+    @zip -r ./$(MODNAME).zip "$(MODSDIR)/$(MODNAME)"
     @echo "   ...done"
 
-release:  checks copyover install
-    @echo "making $@..."
-    @zip -r $(MODNAME).zip "$(MODNAME)"
-    @echo "**** REMEMBER TO UPDATE VERSION NUMBER IN About/About.xml"
-    @echo "   ...done"
+run : FORCE
+    @-mv $(LOGFILE) $(LASTLOGFILE) > /dev/null
+    @echo "Logging to $(LOGFILE)..."
+    @nohup $(RIMWORLDAPPHOME)/Contents/MacOS/RimWorldMac -quicktest -logfile $(LOGFILE)
+
+$(MODS) : FORCE
+    @echo "installing $@ Mod..."
+    @make Assemblies/$@.dll
+    @rm -Rf $(MODSDIR)/$@
+    @mkdir $(MODSDIR)/$@
+    @rsync -a $@ $(MODSDIR) \
+        --exclude _old \
+        --exclude $@/Source/$@/obj \
+        --exclude $@/Source/$@/bin \
+        --exclude $@/Source/$@/Properties \
+        --exclude $@/Assemblies \
+        --exclude $@/Hidden
+    @mkdir $(MODSDIR)/$@/Assemblies
+    @cp $@/Assemblies/$@.dll $(MODSDIR)/$@/Assemblies/.
+    @echo "  created mod at: $(MODSDIR)"
+    @echo "...done $@"
+
+# Copy assemblies from Compile dir to Mod's Assemblies folder
+Assemblies/%.dll :
+    @echo "  copy '$(*F).dll' to Assemblies folder..."
+    @cp ./$(*F)/Source/$(*F)/obj/Debug/$(*F).dll ./$(*F)/Assemblies/$(*F).dll
+    @echo "  ...done, '$(*F).dll' in Assemblies"
 ```
 * When editing source code using whatever editor (Mac or Windows 10), recompile in Windows 10.
   * The files are shared across OSes so no reason to copy/paste anything.
