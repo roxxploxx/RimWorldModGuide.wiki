@@ -20,7 +20,7 @@ Seriously, there are so many mods, there is generally one, probably of high qual
 
 * [RimWorld Wiki - XML file structure and loading](http://rimworldwiki.com/wiki/Modding_Tutorials/XML_file_structure)
 * [RimWorld Wiki - Testing](http://rimworldwiki.com/wiki/Modding_Tutorials/Testing_mods)
-* [A17 Modding Updates](https://ludeon.com/forums/index.php?topic=32735.0)
+* [A17 Modding Updates](https://ludeon.com/forums/index.php?topic=32735.0) - by ZorbaTHut
 
 ## Step 3: Useful Links, Reference Constantly
 
