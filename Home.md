@@ -2,7 +2,7 @@
 
 > Where RimWorld modders come to get started... or not, I mean I dunno. There might be something useful around here...
 
-This guide will assist people trying to mod RimWorld, especially those doing more advanced modding. There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and approaches to deeper understanding over step-by-step instruction. 
+**This guide will assist people trying to mod RimWorld, especially those doing more advanced modding.** There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and approaches to deeper understanding over step-by-step instruction. 
 
 Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
 
@@ -23,12 +23,12 @@ These tutorials are meant to get you up and running with the topics. They are no
 
 ### Basics and Good-To-Knows
 * [[The Basics of Modding | SHORTTUTORIAL: The Basics of Modding]] - Read this first.
-* [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
-* [[Things and ThingDef and Components | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
 * [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
 * [[Make a Component | SHORTTUTORIAL: Make a Component]] - Make a useful, reusable, nugget of functionality.
+* [[Things and ThingDef and Components | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
 * [[Facilities | SHORTTUTORIAL: Facilities]] - Facilities link furniture and other items together. ex. lamp and power
 * [Color Mask Guide](https://github.com/seraphile/rimshare/wiki/Colouring-in-Images) **[external link - by Sera]** - How RimWorld colors your images
+* [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
 
 
 ### More In-Depth
