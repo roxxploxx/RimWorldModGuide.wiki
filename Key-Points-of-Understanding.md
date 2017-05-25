@@ -6,7 +6,7 @@
 * Ok, other approach. Find a ThingDef similar to what you want and modify it.
 
 ### C# Key Points
-* "Verse.Thing" (**Thing** hereafter) is the base of every class. So, "RimWorld.Plant" inherits from it.
+* "Verse.Thing" (**Thing** hereafter) is the base of every "thing" on the map. So, "RimWorld.Plant" inherits from it.
 * **Thing** is instantiated in RimWorld to create an object.
 * **Thing** contains a "def" of "Verse.ThingDef".
 * "Verse.ThingDef" (**ThingDef** hereafter) is populated by the XML files and used to create a Thing.
