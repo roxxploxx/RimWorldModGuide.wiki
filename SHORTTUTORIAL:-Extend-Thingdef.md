@@ -1,8 +1,4 @@
 
-# NOTE: This is largely outdated due to [A17's PatchOperations](https://gist.github.com/Zhentar/4a1b71cea45b9337f70b30a21d868782). Skip this.
-
----
-
 # So you want to be able to... add new tags to a &lt;Def&gt; when you're defining a new Def (ex. ThingDef)?
 
 
