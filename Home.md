@@ -19,7 +19,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 ## Short Tutorials
 
-These tutorials are meant to get you up and running with the topics. They are not comprehensive but after going through them, you should be able to figure the rest of it out. Basically, this is what I needed to know before I could do anything useful on this topic...
+**These tutorials are not comprehensive but you should get you up and running with the topic.** Basically, this is what I needed to know before I could do anything useful on the topic...
 
 ### Basics and Good-To-Knows
 * [[The Basics of Modding | SHORTTUTORIAL: The Basics of Modding]] - Read this first.
