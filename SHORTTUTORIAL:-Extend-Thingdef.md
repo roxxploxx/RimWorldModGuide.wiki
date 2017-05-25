@@ -5,6 +5,10 @@
 # So you want to be able to... add new tags to a &lt;Def&gt; when you're defining a new Def (ex. ThingDef)?
 
 
+---
+
+
+
 # Quick Steps
 1. In code, create a new class (ex. "AThingDef") in your namespace (ex. "A") that inherits from ThingDef.
 2. In code, add an attribute to this class (ex. "public int A = 1;").
