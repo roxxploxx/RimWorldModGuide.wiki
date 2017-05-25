@@ -1,5 +1,8 @@
-# Roxxploxx RimWorld Mod Guide - Welcome!
-This guide will assist people trying to mod RimWorld, especially those doing more advanced modding. There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and approaches of deep topics, over step-by-step instruction. 
+# Roxxploxx Modding Guide - Welcome!
+
+> Where RimWorld modders come to get started... or not, I mean I dunno. There might be something useful around here...
+
+This guide will assist people trying to mod RimWorld, especially those doing more advanced modding. There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and approaches to deeper understanding over step-by-step instruction. 
 
 Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
 
@@ -14,8 +17,8 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 ## Basics of Modding
 ### Approaches
 * **Easy:** Create XML to apply existing functionality in new ways to make new things
-* **Easy if can code:** Create a C# class to make new functionality, which can be applied in XML to ThingDefs.
-* **Harder:** Use Harmony to modify existing code to do things. This is tedious and not covered here but check out the great work of the [HugsLib people](https://ludeon.com/forums/index.php?topic=28066.0) NOTE: If you use code injection, you can screw up other mods, making your mod incompatible with others. 
+* **Easy if can code:** Create a C# class to make new things. These c# classes can be used in XML ThingDefs.
+* **Harder:** Extend Rimwork and use [Harmony in HugsLib](https://ludeon.com/forums/index.php?topic=28066.0) to modify existing code to do brand new things. 
 
 ### So you want to...
 * **Add a new Thing to RimWorld** - Add a new ThingDef in XML
@@ -24,7 +27,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 * **Create new functionality** - If it doesn't exist, create a C# class to do it.
   * **Create new functionality of a Thing in RimWorld** - Create C# object and a ThingDef that uses it with &lt;thingClass&gt; pointing to MyNamespace.MyNewClass.
   * **Add new data to a Thing in RimWorld** - Create a new ThingDef class and use that in your XML as 'Class="YourThingDef"'
-* **Add to the RimWorld code** - See HugsLib and Harmony to insert patches.
+* **Alter the RimWorld code** - See [HugsLib and Harmony](https://ludeon.com/forums/index.php?topic=28066.0) to insert patches.
 
 
 ## Short Tutorials
