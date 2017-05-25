@@ -32,7 +32,6 @@ These tutorials are meant to get you up and running with the topics. They are no
 
 
 ### More In-Depth
-* [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - Extend anything with Component-like functionality.
 * [[JobDefs | SHORTTUTORIAL: JobDefs]] - a bit about creating them
 * [[User Interface | SHORTTUTORIAL: UserInterface]] - **in progress** a tutorial on modding the GUI system of RimWorld
   * [[Add A Tab | SHORTTUTORIAL: Add A Tab]] - add a tab that displays when a Thing is selected. ex. on a Pawn, they are 'Character', 'Gear', 'Social', etc.
@@ -42,6 +41,7 @@ These tutorials are meant to get you up and running with the topics. They are no
   * [[CompAbilityUser | SHORTUTORIAL: CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
   * [[CompActivatableEffect | SHORTTUTORIAL: CompActivableEffect]]- Add items with effects that can be turned on/off. ex. activate lightsabers
 * [[WorldComponent and GameComponent | SHORTTUTORIAL: WorldComponent and GameComponent]] - **in progress** Add map behaviors.
+* [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - **outdated*** - Extend anything with Component-like functionality.
 
 
 ### Advanced Topics
