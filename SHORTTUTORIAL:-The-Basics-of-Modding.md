@@ -1,5 +1,5 @@
-## Basics of Modding
-### Approaches
+
+### Levels of Difficulty
 * **Easy:** Create XML to apply existing functionality in new ways to make new things
 * **Easy if can code:** Create a C# class to make new things. These c# classes can be used in XML ThingDefs.
 * **Harder:** Extend Rimwork and use [Harmony in HugsLib](https://ludeon.com/forums/index.php?topic=28066.0) to modify existing code to do brand new things. 
