@@ -6,13 +6,13 @@
 
 ## ThinkTrees
 
-You can find ThinkTreeDefs XML files in the ThinkTreeDefs folder for Animal, Humanlike and Mechanoid. There are also files for subtrees used across these. ThinkTreeDefs have a `string defName`, `ThinkNode thinkRoot`, `string insertTag` and `int insertPriority`. The defName is useful for cross referencing these nodes. So, you could add in a <ThinkTreeDef> entry outside this hierarchy by referencing that defName via the <treeDef> tag. The `thinkRoot` stores other sub nodes (i.e. `List<ThinkNodes> subNodes`) and it's purpose is to select among these sub nodes for a valid `ThinkResult`. This `ThinkResult` stores the `Job` and the `ThinkNode` that asked for it. 
+You can find ThinkTreeDefs XML files in the ThinkTreeDefs folder for Animal, Humanlike and Mechanoid. There are also files for subtrees used across these. ThinkTreeDefs have a `string defName`, `ThinkNode thinkRoot`, `string insertTag` and `int insertPriority`. The defName is useful for cross referencing these nodes. So, you could add in a `<ThinkTreeDef>` entry outside this hierarchy by referencing that defName via the <treeDef> tag. The `thinkRoot` stores other sub nodes (i.e. `List<ThinkNodes> subNodes`) and it's purpose is to select among these sub nodes for a valid `ThinkResult`. This `ThinkResult` stores the `Job` and the `ThinkNode` that asked for it. 
 
-Of importance for modders are the the <insertTag>. If you create a ThinkTreeDef of your own, you can specify an <insertTag> like this, `<insertTag>Humanlike_PostMain</insertTag>`, to insert your new ThinkTreeDef into the existing ThinkTree.
+Of importance for modders are the `<insertTag>`. If you create a ThinkTreeDef of your own, you can specify an `<insertTag>` like this, `<insertTag>Humanlike_PostMain</insertTag>`, to insert your new ThinkTreeDef into the existing ThinkTree.
 
 ## Jobs and JobDrivers and Toils
 
-A `Job` holds the `JobDef` and Pawn that does it, to make the Pawn do something in the game, that the Pawn or the player thought was a good idea (i.e. the ThinkTrees computed it). The `Job` though is really only a container to track how something gets done. The `JobDriver` class, whose Type is specified by the <driverTag> in <JobDef>, is where the actual definition of how to do the job is done. It is broken down into individual Toils that are completed one at a time, in order. There are many types of Toils so you'll have to look through them later.
+A `Job` holds the `JobDef` and Pawn that does it, to make the Pawn do something in the game, that the Pawn or the player thought was a good idea (i.e. the ThinkTrees computed it). The `Job` though is really only a container to track how something gets done. The `JobDriver` class, whose Type is specified by the `<driverTag>` in `<JobDef>`, is where the actual definition of how to do the job is done. It is broken down into individual Toils that are completed one at a time, in order. There are many types of Toils so you'll have to look through them later.
  
 ## Create a Job : Study Wizardry
 
