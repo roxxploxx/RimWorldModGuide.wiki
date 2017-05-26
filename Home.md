@@ -28,6 +28,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 * [[Things and ThingDef and Components | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
 * [[Facilities | SHORTTUTORIAL: Facilities]] - Facilities link furniture and other items together. ex. lamp and power
 * [Color Mask Guide](https://github.com/seraphile/rimshare/wiki/Colouring-in-Images) **[external link - by Sera]** - How RimWorld colors your images
+* [[How Pawns Think | SHORTTUTORIAL: How Pawns Think]] - An overview on ThingTree, Jobs, JobDrivers and Toils. 
 * [[Mac Modding HowTo | SHORTTUTORIAL: Mac Modding HowTo]] - I use a Mac, you can too. 
 
 
