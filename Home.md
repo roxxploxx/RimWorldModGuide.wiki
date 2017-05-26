@@ -32,8 +32,8 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 
 ### More In-Depth
-* [[Jobs and Work | SHORTTUTORIAL: Jobs and Work]] - a bit about creating them
-* [[User Interface | SHORTTUTORIAL: UserInterface]] - **in progress** a tutorial on modding the GUI system of RimWorld
+* [[Jobs and Work | SHORTTUTORIAL: Jobs and Work]] - **stub page only** - a bit about creating them
+* [[User Interface | SHORTTUTORIAL: UserInterface]] - **in progress** - a tutorial on modding the GUI system of RimWorld
   * [[Add A Tab | SHORTTUTORIAL: Add A Tab]] - add a tab that displays when a Thing is selected. ex. on a Pawn, they are 'Character', 'Gear', 'Social', etc.
   * [[Widgets | SHORTTUTORIAL: Widgets]] - how to build UIs with RimWorld's Widgets (hint, use Cards!)
 * **Add Abilities to Pawns** - Jecrell has done some great work putting these drop-in DLLs together for us
