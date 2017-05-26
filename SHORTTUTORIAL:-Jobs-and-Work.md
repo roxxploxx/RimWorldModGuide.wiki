@@ -7,6 +7,8 @@ In other words, I'd really like to find time to fill this in. There have been a 
 ## Request
 > Hey @roxxploxx !  I really like the work you did there.  Can I make a suggestion?  I'd like to see a Workgiver, JobGiver, JobDriver (and hopefully too, JoyGiver) relational breakdown on there as well.
 
+Here's what they submitted:
+![diagram on Jobs by white_alter on Discord](https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/Jobs_from_white_alter.png)
 
 ## From user "Walking Problem" on Discord
 
