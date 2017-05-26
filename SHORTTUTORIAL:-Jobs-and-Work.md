@@ -1,3 +1,12 @@
+# STUB PAGE
+
+In other words, I'd really like to find time to fill this in. There have been a lot of questions about this topic and even requests for me to create a page explaining it. Unfortunately, I don't know much about it... yet...
+
+---
+
+## Request
+> Hey @roxxploxx !  I really like the work you did there.  Can I make a suggestion?  I'd like to see a Workgiver, JobGiver, JobDriver (and hopefully too, JoyGiver) relational breakdown on there as well.
+
 
 ## From user "Walking Problem" on Discord
 
