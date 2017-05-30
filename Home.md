@@ -36,10 +36,11 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 * [[User Interface | SHORTTUTORIAL: UserInterface]] - **in progress** - a tutorial on modding the GUI system of RimWorld
   * [[Add A Tab | SHORTTUTORIAL: Add A Tab]] - add a tab that displays when a Thing is selected. ex. on a Pawn, they are 'Character', 'Gear', 'Social', etc.
   * [[Widgets | SHORTTUTORIAL: Widgets]] - how to build UIs with RimWorld's Widgets (hint, use Cards!)
-* **Add Abilities to Pawns** - Jecrell has done some great work putting these drop-in DLLs together for us
+* **[[Jec'sTools|https://github.com/jecrell/JecsTools]]** - Jecrell has done some great work putting these drop-in DLLs together for us
   * [[CompSlotLoadable | SHORTUTORIAL: CompSlotLoadable]] - add slots to items (i.e. gems, ammo, etc.)
   * [[CompAbilityUser | SHORTUTORIAL: JecsTools.CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
   * [[CompActivatableEffect | SHORTTUTORIAL: CompActivableEffect]]- Add items with effects that can be turned on/off. ex. activate lightsabers
+  * [[CompToggleDefs | SHORTTUTORIAL: CompToggleDefs]] - A situational Component that allows you to toggle the ThingDef of a selected Thing via a radio button menu. ex. Change a ring to be for a pinky finger versus a ring or index finger.
 * [[WorldComponent and GameComponent | SHORTTUTORIAL: WorldComponent and GameComponent]] - **in progress** Add map behaviors.
 * [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - **outdated*** - Extend anything with Component-like functionality.
 
