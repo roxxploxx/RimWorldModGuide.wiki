@@ -1,9 +1,8 @@
-# CompAbilityUser - part of JecsTools - !!!In Progress!!!
+# JecsTools.CompAbilityUser - part of JecsTools - !!!In Progress!!!
 
 "RimWorld Pawn Component. This allows developers to create their own "verbs" that can be added to pawns as buttons. Spells with cooldowns? Check. Original credit goes to Cpt. Ohu for creating the original code. This was primarily extracted from the Warhammer 40k project with select changes. https://ludeon.com/forums/index.php?topic=28422.0"
 
 > Github Location: [jecrell/JecsTools](https://github.com/jecrell/JecsTools)
-
 
 1. Extend CompAbilityUser
 
