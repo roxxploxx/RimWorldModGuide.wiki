@@ -49,7 +49,7 @@ This element will add the ITab to the item that will be able to Toggle it's def.
 
 Now, create additional ThingDef entries for all the different types/flavors of toggleable def you wish to have. Anything in here will overwrite its parent. The following must be set appropriately though:
 
-* The `<defName>` element MUST follow this format: `previous thingdef name | `"_TOGGLEDEF_"` | key`. Key doesn't really matter except that it must be different from all other items. The `"_TOGGLEDEF_"` is used to identify a toggleable ThingDef and if missing, will not connect this new child to the parent. I.e. at start, the CompToggleDef will search every ThingDef and see if they are a child.
+* The `<defName>` element MUST follow this format: `previous thingdef name | "_TOGGLEDEF_" | key`. Key doesn't really matter except that it must be different from all other items. The `"_TOGGLEDEF_"` is used to identify a toggleable ThingDef and if missing, will not connect this new child to the parent. I.e. at start, the CompToggleDef will search every ThingDef and see if they are a child.
 
 * The "ParentName" must be set to the about ThingDef entry. 
 
