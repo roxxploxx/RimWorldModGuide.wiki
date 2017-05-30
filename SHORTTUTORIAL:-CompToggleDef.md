@@ -53,7 +53,6 @@ Now, create additional ThingDef entries for all the different types/flavors of t
 
 * The "ParentName" must be set to the about ThingDef entry. 
 
-Below, 
 
 ```xml
 <ThingDef ParentName="Apparel_MyRing">
