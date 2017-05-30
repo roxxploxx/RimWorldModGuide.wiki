@@ -40,7 +40,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
   * [[CompSlotLoadable | SHORTUTORIAL: CompSlotLoadable]] - add slots to items (i.e. gems, ammo, etc.)
   * [[CompAbilityUser | SHORTUTORIAL: JecsTools.CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
   * [[CompActivatableEffect | SHORTTUTORIAL: CompActivableEffect]]- Add items with effects that can be turned on/off. ex. activate lightsabers
-  * [[CompToggleDefs | SHORTTUTORIAL: CompToggleDefs]] - A situational Component that allows you to toggle the ThingDef of a selected Thing via a radio button menu. ex. Change a ring to be for a pinky finger versus a ring or index finger.
+  * [[CompToggleDef | SHORTTUTORIAL: CompToggleDef]] - A situational Component that allows you to toggle the ThingDef of a selected Thing via a radio button menu. ex. Change a ring to be for a pinky finger versus a ring or index finger.
 * [[WorldComponent and GameComponent | SHORTTUTORIAL: WorldComponent and GameComponent]] - **in progress** Add map behaviors.
 * [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - **outdated*** - Extend anything with Component-like functionality.
 
