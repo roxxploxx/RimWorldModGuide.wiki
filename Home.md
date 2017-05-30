@@ -38,7 +38,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
   * [[Widgets | SHORTTUTORIAL: Widgets]] - how to build UIs with RimWorld's Widgets (hint, use Cards!)
 * **Add Abilities to Pawns** - Jecrell has done some great work putting these drop-in DLLs together for us
   * [[CompSlotLoadable | SHORTUTORIAL: CompSlotLoadable]] - add slots to items (i.e. gems, ammo, etc.)
-  * [[CompAbilityUser | SHORTUTORIAL: CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
+  * [[CompAbilityUser | SHORTUTORIAL: JecsTools.CompAbilityUser]] - Add abilities to Pawns that can be clicked on. ex. spells, jedi abilities
   * [[CompActivatableEffect | SHORTTUTORIAL: CompActivableEffect]]- Add items with effects that can be turned on/off. ex. activate lightsabers
 * [[WorldComponent and GameComponent | SHORTTUTORIAL: WorldComponent and GameComponent]] - **in progress** Add map behaviors.
 * [[ExtendedThings | SHORTTUTORIAL: ExtendedThings]] - **outdated*** - Extend anything with Component-like functionality.
