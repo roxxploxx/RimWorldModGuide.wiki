@@ -118,11 +118,6 @@ This is a ring of warmth that can be worn on various fingers. I only show two fi
             <li Class="CompToggleDef.CompProperties_ToggleDef">
                 <labelKey>UM_Tab_ToggleDef_Rings</labelKey>
             </li>
-            <li Class="CompSlotLoadable.CompProperties_SlotLoadable">
-                <slots>
-                    <li>SlotTest</li>
-                </slots>
-            </li>
         </comps>
         <costList>
             <Gold>10</Gold>
