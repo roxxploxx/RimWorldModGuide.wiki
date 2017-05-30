@@ -78,3 +78,84 @@ So the ITab will show "Worn On" and when selected, a window will open and allow 
     <MyLabelOnITabForChangingDef>Worn On</MyLabelOnITabForChangingDef>
 </LanguageData>
 ```
+
+
+# Example
+
+This is a ring of warmth that can be worn on various fingers. I only show two fingers (right pinky and ring).
+
+```xml
+    <!-- Ring of Warmth-->
+    <ThingDef Name="Apparel_RingOfWarmth" Abstract="True" ParentName="WizardArmorMakeableBase">
+        <selectable>true</selectable>
+        <description>Infused with arcane energy, this ring radiates a warmth throughouth your body.</description>
+        <techLevel>Neolithic</techLevel>
+        <recipeMaker>
+            <skillRequirements>
+                <li>
+                    <skill>Wizardry</skill>
+                    <minLevel>3</minLevel>
+                </li>
+            </skillRequirements>
+            <researchPrerequisite>Elementalism</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Pawn/Humanlike/Apparel/Wizardry/Ring</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <WorkToMake>3000</WorkToMake>
+            <MaxHitPoints>100</MaxHitPoints>
+            <Insulation_Cold>-25</Insulation_Cold>
+        </statBases>
+        <thingCategories>
+            <li>Apparel</li>
+        </thingCategories>
+        <inspectorTabs>
+            <li>CompToggleDef.ITab_ToggleDef</li>
+        </inspectorTabs>
+        <comps>
+            <li Class="CompToggleDef.CompProperties_ToggleDef">
+                <labelKey>UM_Tab_ToggleDef_Rings</labelKey>
+            </li>
+            <li Class="CompSlotLoadable.CompProperties_SlotLoadable">
+                <slots>
+                    <li>SlotTest</li>
+                </slots>
+            </li>
+        </comps>
+        <costList>
+            <Gold>10</Gold>
+            <PowerRune>1</PowerRune>
+            <BindingRune>2</BindingRune>
+            <ControlRune>1</ControlRune>
+        </costList>
+        <apparel>
+            <worngraphicPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</worngraphicPath>
+            <layers>
+                <li>Belt</li>
+            </layers>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="Apparel_RingOfWarmth">
+        <defName>Apparel_RingOfWarmth_TOGGLEDEF_RP</defName>
+        <label>ring of warmth (RPinky)</label>
+        <apparel>
+            <layers>
+                <li>Belt</li>
+            </layers>
+            <bodyPartGroups>
+                <li>RightHandPinky</li>
+            </bodyPartGroups>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="Apparel_RingOfWarmth">
+        <defName>Apparel_RingOfWarmth_TOGGLEDEF_RR</defName>
+        <label>ring of warmth (RRing)</label>
+        <apparel>
+            <bodyPartGroups>
+                <li>RightHandRingFinger</li>
+            </bodyPartGroups>
+        </apparel>
+    </ThingDef>
+```
