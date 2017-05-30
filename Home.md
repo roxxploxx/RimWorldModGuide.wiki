@@ -46,6 +46,7 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 ### Advanced Topics
 * [DefPatches](https://gist.github.com/Zhentar/4a1b71cea45b9337f70b30a21d868782) **[external link - by Zhentar]** - Modify existing items with XSLT translations in A17
+  * [[More on DefPatches| SHORTTUTORIAL: DefPatches]] - additional information
 * [[Harmony | SHORTTUTORIAL: Harmony]] - Using harmony for non-destructive detouring of code... i.e. modify existing RimWorld code.
 
 
