@@ -5,6 +5,8 @@
 
 A situational Component that allows you to toggle the ThingDef of a selected Thing via a radio button menu. ex. Change a ring to be for a pinky finger versus a ring or index finger. 
 
+<img src="https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompToggleDef1.png" width="400" />
+<img src="https://github.com/roxxploxx/RimWorldModGuide/blob/master/src/CompToggleDef2.png" width="400" />
 
 # Usage
 
