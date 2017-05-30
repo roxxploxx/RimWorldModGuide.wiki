@@ -23,7 +23,6 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 ### Basics and Good-To-Knows
 * [[The Basics of Modding | SHORTTUTORIAL: The Basics of Modding]] - Read this first.
-* [[Extend Thingdef | SHORTTUTORIAL: Extend Thingdef]] - When you want to add new tags/attributes to an XML description.
 * [[Make a Component | SHORTTUTORIAL: Make a Component]] - Make a useful, reusable, nugget of functionality.
 * [[Things and ThingDef and Components | SHORTTUTORIAL: Things and ThingDef and Components]] - How are objects/classes/comps handled?  
 * [[Facilities | SHORTTUTORIAL: Facilities]] - Facilities link furniture and other items together. ex. lamp and power
@@ -48,3 +47,9 @@ NOTE: I love feedback, so find me on Discord : Roxxploxx.
 ### Advanced Topics
 * [DefPatches](https://gist.github.com/Zhentar/4a1b71cea45b9337f70b30a21d868782) **[external link - by Zhentar]** - Modify existing items with XSLT translations in A17
 * [[Harmony | SHORTTUTORIAL: Harmony]] - Using harmony for non-destructive detouring of code... i.e. modify existing RimWorld code.
+
+
+
+---
+
+[[Old and Out of Date Pages | Old and Out of Date Pages]]
