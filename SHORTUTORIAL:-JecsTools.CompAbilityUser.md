@@ -4,6 +4,11 @@
 
 > Github Location: [jecrell/JecsTools](https://github.com/jecrell/JecsTools)
 
+---
+
+See this example of a Spellbook created using this mod : [Unifica Magica Wizard Spellbook](https://www.youtube.com/watch?v=7bA281-yWFk)
+
+---
 1. Extend CompAbilityUser
 
 ```csharp
