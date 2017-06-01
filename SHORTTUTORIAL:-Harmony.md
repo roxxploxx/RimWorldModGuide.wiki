@@ -9,7 +9,7 @@
 
 * Install via HugsLib: https://github.com/UnlimitedHugs/RimworldHugsLib
   * Or, direct link to Harmony: https://github.com/pardeike/Harmony
-* Other help pages: [Harmony's Wiki](https://github.com/pardeike/Harmony/wiki) and the [HugsLib Wiki](https://github.com/UnlimitedHugs/RimworldHugsLib/wiki/Introduction-to-Patching)
+* Other help pages: [Harmony's Wiki](https://github.com/pardeike/Harmony/wiki) and the [HugsLib Wiki](https://github.com/UnlimitedHugs/RimworldHugsLib)
 
 # High Level Understanding
 
