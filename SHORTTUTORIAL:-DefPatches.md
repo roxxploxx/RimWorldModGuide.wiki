@@ -7,8 +7,8 @@ There are a few additional things to be said:
 
 ---
 
-* *On else if* - need a link about this
-* *Selecting both `Defs` and `ThingDefs`* - Sometimes, your xpaths will have to modify both of these root elements. You can create an xpath that checks both of these:
+* **On else if** - need a link about this
+* **Selecting both `Defs` and `ThingDefs`** - Sometimes, your xpaths will have to modify both of these root elements. You can create an xpath that checks both of these (need someone to validate this works):
 
 ```xml
 *[self::Def or self::ThingDef]/foo/bar
