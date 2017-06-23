@@ -4,7 +4,7 @@
 
 **This guide is for the modders of RimWorld.** There are many guides out there but with spotty coverage of topics (from thin to outstanding) or at different technical levels. I will try to focus on high-level understanding and style, over step-by-step instructions.
 
-Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun.
+Modding is a great way to play RimWorld and to customize it to your needs and joys! Have fun. 
 
 * [[Getting Started at Modding]]
 * [[Key Points of Understanding]]
@@ -14,6 +14,11 @@ Modding is a great way to play RimWorld and to customize it to your needs and jo
 NOTE: I love feedback, so find me on Discord : Roxxploxx.
 
 
+
+**And, if you're finding this helpful? [Support me on Patreon](https://www.patreon.com/roxxploxx). Thanks!**
+
+
+***
 
 
 
