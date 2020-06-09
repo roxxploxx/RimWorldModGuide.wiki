@@ -23,11 +23,16 @@ Macs can modify XML readily but are severely limited in modding RimWorld because
   \--- /Releases - Where I archive releases that I put into Github
 ```
   * Note that I add a `Hidden` directory to my MyModName folder to store things like planning documents and raw image files. These won't be copied by the makefile below as part of the local module folder.
-* Virtualize Microsoft Visual Studio on Windows 10 with [VirtualBox](http://www.virtualbox.org).
-  * Wasn't hard to set up and Visual Studio is free now. 
-* In Windows 10, decompile the source code so you can read it.
-  * [use ILSpy](http://rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
-* In Mac OS, Share the $ModHome directory via the VirtualBox 'Shared Folders' configuration. It shows up as drive e: for me in Windows 10.
+* Get running: Microsoft Visual Studio and ILSpy by
+  * Virtualize Windows 10 with  
+    - Microsoft Visual Studio on Windows 10 with [VirtualBox](http://www.virtualbox.org).
+      - Wasn't hard to set up and Visual Studio is free now. 
+    * In Windows 10, decompile the source code so you can read it.
+      * [use ILSpy](http://rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
+    * In Mac OS, Share the $ModHome directory via the VirtualBox 'Shared Folders' configuration. It shows up as drive e: for me in Windows 10.
+  - Now you can natively develop on a Mac
+    - Download Visual Studio for Mac
+    - Use [ILSpy on Avalonial](https://github.com/icsharpcode/AvaloniaILSpy/releases) to decompile source code
 * In Mac OS, set up the Makefile to automate tasks:
 ```
 RIMWORLDAPPHOME=$(HOME)/Library/Application\ Support/Steam/steamapps/common/RimWorld/RimWorldMac.app
@@ -85,7 +90,7 @@ Assemblies/%.dll :
     @cp ./$(*F)/Source/$(*F)/obj/Debug/$(*F).dll ./$(*F)/Assemblies/$(*F).dll
     @echo "  ...done, '$(*F).dll' in Assemblies"
 ```
-* When editing source code using whatever editor (Mac or Windows 10), recompile in Windows 10.
+* When editing source code using whatever editor (Mac or Windows 10), recompile in Visual Studio (mac/win)
   * The files are shared across OSes so no reason to copy/paste anything.
 * To make a package, after changing XML or recompiling code, run the make command: `make install`
   * Be sure to watch the output as this runs an XML format checker to catch simple parse errors.
