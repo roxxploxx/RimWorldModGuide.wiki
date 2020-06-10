@@ -31,7 +31,7 @@ Macs can modify XML readily but are severely limited in modding RimWorld because
     * In Mac OS, Share the $ModHome directory via the VirtualBox 'Shared Folders' configuration. It shows up as drive e: for me in Windows 10.
   - Now you can natively develop on a Mac
     - Download Visual Studio for Mac
-    - Decompile the RimWorld src: [use ILSpy](http://rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
+    - Decompile the RimWorld src: [use ILSpy](http://rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code) - NOTE: I never could get ILSpy to work on a Mac. I virtualized it on Windows and did a decompile.
 * In Mac OS, set up the Makefile to automate tasks:
 ```
 RIMWORLDAPPHOME=$(HOME)/Library/Application\ Support/Steam/steamapps/common/RimWorld/RimWorldMac.app
